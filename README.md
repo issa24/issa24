@@ -28,7 +28,7 @@ I’m eager to collaborate on Data Science projects, especially those involving:
 
 ### Get in Touch
 
-* Email: (mailto:issa.abdulkadir@yahoo.com)
+* Email: ()
 * LinkedIn: 
 * Portfolio: (https://issa24.github.io/Data-Science-Portfolio/#/)
 
